@@ -1,5 +1,5 @@
 
-from calculator import tambah, kurang, kali, bagi
+from calculator import tambah, kurang, kali, bagi, pangkat
 
 
 def main():
@@ -8,10 +8,11 @@ def main():
     print("2. Pengurangan")
     print("3. Perkalian")
     print("4. Pembagian")
+    print("5. Pangkat")
 
-    pilihan = input("Pilih operasi (1-4): ")
+    pilihan = input("Pilih operasi (1-5): ")
 
-    if pilihan not in ["1", "2", "3", "4"]:
+    if pilihan not in ["1", "2", "3", "4", "5"]:
         print("Pilihan tidak valid.")
         return
 
@@ -25,8 +26,10 @@ def main():
             hasil = kurang(angka1, angka2)
         elif pilihan == "3":
             hasil = kali(angka1, angka2)
-        else:
+        elif pilihan == "4":
             hasil = bagi(angka1, angka2)
+        elif pilihan == "5":
+            hasil = pangkat(angka1, angka2)
 
         print("Hasil perhitungan:", hasil)
 
