@@ -31,7 +31,7 @@ def main():
         print("Hasil perhitungan:", hasil)
 
     except ValueError as error:
-        print("Terjadi kesalahan:", error)
+        print("Input tidak valid:", error)
 
 
 if __name__ == "__main__":
